@@ -6,6 +6,11 @@ At the moment there is just basic functionality of a toy model to illustrate the
 
 The ultimate goal of this package is to provide a common class structure for regulatory objects.
 
+Exact offline experiments: [task-relevant sensors](experiments/task_relevant_sensor.md),
+[complementary reads](experiments/lookahead_reads.md), [adaptive routing](experiments/routing_cue.md),
+and [late-question handoffs](experiments/late_question.md). See also the
+[paired harness scoring control](experiments/paired_scoring.md).
+
 TO DO:
 
 1.  Ability to input game, not just game_size (so can compare multiple runs on same game).  
