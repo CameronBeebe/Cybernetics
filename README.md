@@ -8,7 +8,8 @@ The ultimate goal of this package is to provide a common class structure for reg
 
 Exact offline experiments: [task-relevant sensors](experiments/task_relevant_sensor.md),
 [complementary reads](experiments/lookahead_reads.md), [adaptive routing](experiments/routing_cue.md),
-and [late-question handoffs](experiments/late_question.md).
+and [late-question handoffs](experiments/late_question.md). See also the
+[paired harness scoring control](experiments/paired_scoring.md).
 
 TO DO:
 
